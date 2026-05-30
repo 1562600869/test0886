@@ -1,0 +1,26 @@
+[
+  {
+    "id": "RES-0001",
+    "item_id": "ITEM-0001",
+    "result": "符合",
+    "evidence": "/screenshots/password-policy.png",
+    "checker": "张工",
+    "checked_at": "2026-05-30 16:37:29"
+  },
+  {
+    "id": "RES-0002",
+    "item_id": "ITEM-0002",
+    "result": "不符合",
+    "evidence": "/screenshots/access-control-missing.png",
+    "checker": "张工",
+    "checked_at": "2026-05-30 16:37:29"
+  },
+  {
+    "id": "RES-0003",
+    "item_id": "ITEM-0003",
+    "result": "不适用",
+    "evidence": "",
+    "checker": "李工",
+    "checked_at": "2026-05-30 16:37:29"
+  }
+]
